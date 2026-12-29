@@ -2,10 +2,10 @@
 
 # 1. Méthode verifier_nom():
 
-# 1.A. Signature : "def verifier_nom(self, nom, deja_la)" - > str.
-                 Types : "nom" -> "str", "deja_la" -> "list " (d'equipe ou de poste).
+1.A. Signature : "def verifier_nom(self, nom, deja_la)" - > str.
+Types : "nom" -> "str", "deja_la" -> "list " (d'equipe ou de poste).
 
-# 1.B. Code : def verifier_nom(self, nom, deja_la):
+1.B. Code : def verifier_nom(self, nom, deja_la):
         """ Cette méthode sert à vérifier que le "nom" encodé respecte bien les consignes d'encodage.
         PRE : La méthode reçoit un paramètre "nom" qui est une chaine (str). 
             Le paramètre "deja_la" contient la liste des postes ou équipes qui seraient déjà présentes, il est de type str (liste d'objets).
@@ -21,7 +21,7 @@
                 raise ErreurJeu(f"« {nom} » existe déjà.")
         return nom
 
-# 1.C. Tableau des valeurs d'entrées/sorties ([Chiens] => indique une liste contenant l'équipe "Chiens") :
+1.C. Tableau des valeurs d'entrées/sorties ([Chiens] => indique une liste contenant l'équipe "Chiens") :
 
 | nom | deja_la | Sortie prévue |
 |---|---|---|
@@ -38,9 +38,9 @@
 
 # 2. Méthode calculer_rotation():
 
-# 2.A. Signature : "def calculer_rotation(self)" -> "None" 
+2.A. Signature : "def calculer_rotation(self)" -> "None" 
 
-# 2.B. Code : def calculer_rotation(self):
+2.B. Code : def calculer_rotation(self):
         # Rotation en décalage : au créneau t, l'équipe i va à la position
         # (i + t) % nombre de positions. Deux équipes ne sont donc jamais
         # au même poste en même temps, et personne ne refait un poste.
@@ -90,7 +90,7 @@
         self.creneaux = creneaux
         self.passages = passages
 
-# 2.C. Tableau des valeurs d'entrées/sorties : 
+2.C. Tableau des valeurs d'entrées/sorties : 
 
 | Équipes / postes / heures | Sortie prévue |
 |---|---|
@@ -108,10 +108,10 @@
 
 # 3. Méthode equipe_eu_poste():
 
-# 3.A. Signature : "def equipe_au_poste(self, poste, creneau)" -> "None" ou "Equipe"
+3.A. Signature : "def equipe_au_poste(self, poste, creneau)" -> "None" ou "Equipe"
                 Types : "poste" -> "Poste", "creneau" -> "Creneau"
 
-# 3.B. Code : def equipe_au_poste(self, poste, creneau):
+3.B. Code : def equipe_au_poste(self, poste, creneau):
         """ Cette méthode a pour but de savoir quel équipe se trouve au post demandé, à un créneau donné.
             PRE : On reçoit en paramètre "poste" qui est un objet de type Poste et qui nous indique quel poste nous voulons vérifier. 
             On reçoit aussi "creneau" qui est un objet de type Creneau.
@@ -125,7 +125,7 @@
                 return p.equipe
         return None  # personne à ce poste pendant ce créneau
 
-# 3.C. Tableau des valeurs d'entrées/sorties (jeu d'exemple): 
+3.C. Tableau des valeurs d'entrées/sorties (jeu d'exemple): 
 
 | poste | creneau | Sortie prévue |
 |---|---|---|
